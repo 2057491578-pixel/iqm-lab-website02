@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>document.documentElement.dataset.bg = "light";</script>
+    <style>html, body { background: #f4f2ec; } #home, #stm-canvas { background: #f4f2ec; } .hero-shade { background: transparent; }</style>
+    <title>Imaging Quantum Materials | USTC</title>
+    <meta
+      name="description"
+      content="Atomic-scale imaging and spectroscopy of quantum materials."
+    />
+    <link rel="stylesheet" href="styles.css?v=48" />
+  </head>
+  <body data-page="home">
+    <header class="site-header" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Imaging Quantum Materials home">
+        <span class="brand-mark">IQM</span>
+        <span class="brand-text" data-i18n="brand.name">Imaging Quantum Materials</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="research.html" data-i18n="nav.research">Research</a>
+        <a href="publications.html" data-i18n="nav.publications">Publications</a>
+        <a href="people.html" data-i18n="nav.people">People</a>
+        <a href="news.html" data-i18n="nav.news">News</a>
+        <a href="facilities.html" data-i18n="page.facilities.kicker">Facilities</a>
+        <a href="teaching.html" data-i18n="nav.teaching">Teaching</a>
+        <a href="join-us.html" data-i18n="nav.join">Join Us</a>
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Switch language">
+        <span data-lang-option="zh">中文</span>
+        <span aria-hidden="true">/</span>
+        <span data-lang-option="en">EN</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="STM hero animation">
+        <canvas id="stm-canvas" aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-gallery group-carousel" data-carousel data-hero-gallery aria-label="Group photo slideshow">
+          <div class="group-carousel-track">
+            <img class="is-active" src="assets/group/group-0.jpg" alt="Group members photo 1" fetchpriority="high" decoding="async" />
+            <img src="assets/group/group-1.jpg" alt="Group members photo 2" loading="lazy" decoding="async" />
+            <img src="assets/group/group-2.jpg" alt="Group members photo 3" loading="lazy" decoding="async" />
+            <img src="assets/group/group-3.jpg" alt="Group members photo 4" loading="lazy" decoding="async" />
+            <img src="assets/group/group-4.jpg" alt="Group members photo 5" loading="lazy" decoding="async" />
+          </div>
+          <button class="group-carousel-next" type="button" aria-label="Next group photo">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+        <div class="hero-content">
+          <p class="section-kicker" data-i18n="hero.kicker">University of Science and Technology of China</p>
+          <h1 class="hero-title" data-i18n="hero.title">
+            <span>Imaging</span>
+            <span>Quantum</span>
+            <span>Materials at the</span>
+            <span>Atomic Scale</span>
+          </h1>
+          <p class="hero-copy" data-i18n="hero.copy">
+            We use high-resolution scanning tunneling microscopy and spectroscopy
+            together with molecular beam epitaxy to visualize, understand, and
+            manipulate collective electronic behavior in quantum materials.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="research.html" data-i18n="hero.primary">Explore Research</a>
+            <a class="button ghost" href="join-us.html" data-i18n="hero.secondary">Join the Lab</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="split-section">
+          <div>
+            <p class="section-kicker" data-i18n="about.kicker">About</p>
+            <h2 data-i18n="about.title">Quantum phases become visible when measured locally</h2>
+          </div>
+          <div class="text-panel">
+            <p class="about-tags" data-i18n="about.tags">STM / STS 路 MBE 路 QUANTUM MATERIALS</p>
+            <p class="about-copy" data-i18n="about.p1">
+              The group studies emergent states in condensed matter systems where
+              interactions, topology, and reduced dimensionality create electronic
+              phases that are difficult to predict from averaged measurements alone.
+            </p>
+            <p class="about-copy" data-i18n="about.p2">
+              High-resolution STM/STS and MBE growth are used together to image
+              local density of states, electronic wavefunctions, broken symmetries,
+              and defect responses with atomic-scale spatial resolution and
+              high energy sensitivity.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section research-section" id="research">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="research.kicker">Research</p>
+          <h2 data-i18n="research.title">Real-space probes of correlated and topological quantum matter</h2>
+        </div>
+        <div class="research-grid">
+          <article>
+            <span>01</span>
+            <h3 data-i18n="research.card1.title">STM / STS</h3>
+            <p data-i18n="research.card1.copy">
+              Tunneling between an atomically sharp tip and a clean sample surface
+              gives local access to wavefunctions and density of states as functions
+              of position and energy.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3 data-i18n="research.card2.title">Unconventional Superconductivity</h3>
+            <p data-i18n="research.card2.copy">
+              The lab images superconducting gaps, charge order, nematic behavior,
+              vortex states, and many-body effects in kagome, iron-based, iridate,
+              and other strongly correlated systems.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3 data-i18n="research.card3.title">Topological Materials</h3>
+            <p data-i18n="research.card3.copy">
+              Research includes topological insulators, Weyl semimetals, and
+              topological-superconductor candidates where protected boundary
+              modes and interaction effects can be resolved locally.
+            </p>
+          </article>
+        </div>
+        <a class="section-link" href="research.html" data-i18n="home.link.research">Explore research in detail</a>
+      </section>
+
+      <section class="section publications-section" id="publications">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="publications.kicker">Publications</p>
+          <h2 data-i18n="home.publications.title">Selected publications</h2>
+        </div>
+        <div class="publication-layout">
+          <div class="publication-feature">
+            <p data-i18n="publications.summary">
+              37 papers from the lab archive, spanning kagome superconductors,
+              topological matter, correlated oxides, iron-based superconductors,
+              and STM/STS studies before USTC.
+            </p>
+            <div class="publication-stats" aria-label="Publication statistics">
+              <span><strong>37</strong><em data-i18n="publications.stat1">papers</em></span>
+              <span><strong>2024</strong><em data-i18n="publications.stat2">latest update</em></span>
+              <span><strong>PRX / Nature</strong><em data-i18n="publications.stat3">selected venues</em></span>
+            </div>
+          </div>
+          <div class="list-panel publication-list">
+            <a href="https://doi.org/10.1103/PhysRevX.14.041048">
+              <span>2024</span>
+              <strong data-i18n="pub.1.title">Observation of robust one-dimensional edge channels in a three-dimensional quantum spin Hall insulator</strong>
+              <em>Physical Review X 14, 041048</em>
+            </a>
+            <a href="https://doi.org/10.1038/s43246-024-00461-z">
+              <span>2024</span>
+              <strong data-i18n="pub.2.title">Emergence of quantum confinement in topological kagome superconductor CsV3Sb5</strong>
+              <em>Communications Materials 5, 31</em>
+            </a>
+            <a href="https://doi.org/10.1007/s11433-023-2360-y">
+              <span>2024</span>
+              <strong data-i18n="pub.3.title">Imaging momentum-space Cooper pair formation and its competition with the charge density wave gap in a kagome superconductor</strong>
+              <em>Science China Physics, Mechanics & Astronomy 67, 277411</em>
+            </a>
+          </div>
+        </div>
+        <a class="section-link" href="publications.html" data-i18n="home.link.publications">View all 37 publications</a>
+      </section>
+
+      <section class="section people-section" id="people">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="people.kicker">People</p>
+          <h2 data-i18n="people.title">The team</h2>
+        </div>
+        <figure class="group-photo group-carousel" data-carousel aria-label="Group photo slideshow">
+          <div class="group-carousel-track">
+            <img class="is-active" src="assets/group/group-0.jpg" alt="Group members photo 1" fetchpriority="high" decoding="async" />
+            <img src="assets/group/group-1.jpg" alt="Group members photo 2" loading="lazy" decoding="async" />
+            <img src="assets/group/group-2.jpg" alt="Group members photo 3" loading="lazy" decoding="async" />
+            <img src="assets/group/group-3.jpg" alt="Group members photo 4" loading="lazy" decoding="async" />
+            <img src="assets/group/group-4.jpg" alt="Group members photo 5" loading="lazy" decoding="async" />
+          </div>
+          <button class="group-carousel-next" type="button" aria-label="Next group photo">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </figure>
+        <div class="people-block pi-block">
+          <article class="profile-card principal">
+            <img src="assets/people/member-1.jpg" alt="Zhenyu Wang" />
+            <div>
+              <p class="role-label" data-i18n="people.pi.role">Principal Investigator</p>
+              <h3>王震宇 <span>Zhenyu Wang</span></h3>
+              <p>Professor</p>
+              <p>Department of Physics, USTC, 2019-</p>
+              <p>Postdoc at UIUC, 2015-2019</p>
+              <p>PhD at IOP, CAS, 2009-2014</p>
+              <p>Email: zywang2 at ustc.edu.cn</p>
+            </div>
+          </article>
+        </div>
+        <a class="section-link" href="people.html" data-i18n="home.link.people">Meet the full team</a>
+      </section>
+      <section class="section split-section" id="news">
+        <div class="news-heading">
+          <p class="section-kicker" data-i18n="news.kicker">News</p>
+          <h2 data-i18n="news.title">Recent updates from the lab</h2>
+        </div>
+        <div class="timeline">
+          <article>
+            <time>Dec 2024</time>
+            <p data-i18n="news.1">Ping Wu received the Special Prize of the President of the Chinese Academy of Sciences.</p>
+          </article>
+          <article>
+            <time>Nov 2024</time>
+            <p data-i18n="news.2">Shuikang Yu received the National Scholarship.</p>
+          </article>
+          <article>
+            <time>Nov 2024</time>
+            <p data-i18n="news.3">The group's work on one-dimensional edge channels appeared in Physical Review X.</p>
+          </article>
+          <article>
+            <time>Jun 2024</time>
+            <p data-i18n="news.4">A kagome-superconductor paper on Cooper-pair formation appeared in SCPMA.</p>
+          </article>
+          <article>
+            <time>May 2023</time>
+            <p data-i18n="news.5">Work on electron-phonon coupling in a kagome nematic state appeared in Nature Physics.</p>
+          </article>
+          <article>
+            <time>Nov 2022</time>
+            <p data-i18n="news.6">Congratulations to Wanru who was awarded the National Scholarship 2022!</p>
+          </article>
+          <article>
+            <time>Sep 2021</time>
+            <p data-i18n="news.7">Our paper Three-Dimensional Charge Density Wave and Surface-Dependent Vortex-Core States in a Kagome Superconductor CsV3Sb5 is published in Physical Review X. Congratulations, Zuowei!</p>
+          </article>
+        </div>
+        <a class="section-link" href="news.html" data-i18n="home.link.news">Read all news</a>
+      </section>
+
+      <section class="section facilities-section" id="openings">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="openings.kicker">Openings & Contact</p>
+          <h2 data-i18n="openings.title">Join a team working at the boundary of instrumentation and quantum matter</h2>
+        </div>
+        <div class="facility-grid">
+          <article>
+            <h3 data-i18n="openings.postdoc.title">Postdoctoral Researchers</h3>
+            <p data-i18n="openings.postdoc.copy">
+              Motivated postdocs are encouraged to apply. Experience with molecular
+              beam epitaxy is especially welcome; interests in correlated-electron
+              systems and topological superconductors are a strong fit.
+            </p>
+          </article>
+          <article>
+            <h3 data-i18n="openings.students.title">Students</h3>
+            <p data-i18n="openings.students.copy">
+              Graduate students and undergraduates interested in many-body physics,
+              topology, STM/STS, and scanning probe microscopy are welcome to get
+              in touch.
+            </p>
+          </article>
+          <article>
+            <h3 data-i18n="openings.contact.title">Contact</h3>
+            <p data-i18n="openings.contact.copy">
+              The group is part of the Laboratory for the Correlated-Electron
+              Matters at USTC. Email: zywang2 at ustc.edu.cn.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="teaching">
+        <div>
+          <p class="section-kicker" data-i18n="teaching.kicker">Teaching</p>
+          <h2 data-i18n="teaching.title">Course materials and lecture notes</h2>
+        </div>
+        <div class="list-panel">
+          <a href="https://iqm.ustc.edu.cn/_upload/article/files/d7/a0/e1ca09754c6093f20a29a1952869/a53e5829-df5d-49d7-b97c-919079cb0c07.pdf">
+            <span>PDF</span>
+            <strong data-i18n="teaching.pdf1">Chapter 1: Introduction & the First Law of Thermodynamics</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <h2 data-i18n="footer.contact.title">Contact Us</h2>
+        <div class="footer-rule" aria-hidden="true"><span></span></div>
+        <p class="footer-lab">
+          <span data-i18n="footer.lab.prefix">We are part of</span>
+          <a href="https://lcem.ustc.edu.cn/" data-i18n="footer.lab.link">Laboratory for the Correlated-Electron Matters</a>
+          <span data-i18n="footer.lab.suffix">at USTC</span>
+        </p>
+        <p class="footer-group" data-i18n="footer.group">Imaging Quantum Materials at the Atomic Scale © University of Science and Technology of China</p>
+        <div class="footer-contact-grid">
+          <a class="footer-contact-item" href="mailto:zywang2@ustc.edu.cn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 6.5h15v11h-15z"/><path d="m5 7 7 6 7-6"/></svg>
+            <span>zywang2 at ustc.edu.cn</span>
+          </a>
+          <a class="footer-contact-item" href="https://www.google.com/maps/search/?api=1&query=University%20of%20Science%20and%20Technology%20of%20China" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6-6.2 6-11a6 6 0 0 0-12 0c0 4.8 6 11 6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
+            <span data-i18n="footer.map">Location on Maps</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js?v=28"></script>
+  </body>
+</html>
+
+

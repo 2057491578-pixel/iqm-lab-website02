@@ -1,0 +1,6 @@
+# Publish only the static Vercel site.
+/*
+!/.gitignore
+!/public/
+!/public/**
+!/vercel.json
